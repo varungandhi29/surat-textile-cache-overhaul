@@ -1,0 +1,100 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: C:\Users\DELL\Desktop\Internship\surat-textile-cache-overhaul\loadtest\loadtest.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 20 max VUs, 46s max duration (incl. graceful stop):
+              * default: Up to 20 looping VUs for 16s over 3 stages (gracefulRampDown: 30s, gracefulStop: 30s)
+
+
+running (01.0s), 05/20 VUs, 41 complete and 0 interrupted iterations
+default   [   6% ] 05/20 VUs  01.0s/16.0s
+
+running (02.0s), 10/20 VUs, 169 complete and 0 interrupted iterations
+default   [  12% ] 10/20 VUs  02.0s/16.0s
+
+running (03.0s), 15/20 VUs, 237 complete and 0 interrupted iterations
+default   [  19% ] 15/20 VUs  03.0s/16.0s
+
+running (04.0s), 19/20 VUs, 354 complete and 0 interrupted iterations
+default   [  25% ] 19/20 VUs  04.0s/16.0s
+
+running (05.0s), 20/20 VUs, 474 complete and 0 interrupted iterations
+default   [  31% ] 20/20 VUs  05.0s/16.0s
+
+running (06.0s), 20/20 VUs, 550 complete and 0 interrupted iterations
+default   [  37% ] 20/20 VUs  06.0s/16.0s
+
+running (07.0s), 20/20 VUs, 668 complete and 0 interrupted iterations
+default   [  44% ] 20/20 VUs  07.0s/16.0s
+
+running (08.0s), 20/20 VUs, 862 complete and 0 interrupted iterations
+default   [  50% ] 20/20 VUs  08.0s/16.0s
+
+running (09.0s), 20/20 VUs, 1005 complete and 0 interrupted iterations
+default   [  56% ] 20/20 VUs  09.0s/16.0s
+
+running (10.0s), 20/20 VUs, 1109 complete and 0 interrupted iterations
+default   [  62% ] 20/20 VUs  10.0s/16.0s
+
+running (11.0s), 20/20 VUs, 1232 complete and 0 interrupted iterations
+default   [  69% ] 20/20 VUs  11.0s/16.0s
+
+running (12.0s), 20/20 VUs, 1364 complete and 0 interrupted iterations
+default   [  75% ] 20/20 VUs  12.0s/16.0s
+
+running (13.0s), 20/20 VUs, 1617 complete and 0 interrupted iterations
+default   [  81% ] 20/20 VUs  13.0s/16.0s
+
+running (14.0s), 20/20 VUs, 1787 complete and 0 interrupted iterations
+default   [  87% ] 20/20 VUs  14.0s/16.0s
+
+running (15.0s), 11/20 VUs, 1919 complete and 0 interrupted iterations
+default   [  94% ] 11/20 VUs  15.0s/16.0s
+
+running (16.0s), 03/20 VUs, 1977 complete and 0 interrupted iterations
+default   [ 100% ] 03/20 VUs  16.0s/16.0s
+
+
+  █ THRESHOLDS 
+
+    http_req_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1980    122.983764/s
+    checks_succeeded...: 100.00% 1980 out of 1980
+    checks_failed......: 0.00%   0 out of 1980
+
+    ✓ status is 200
+
+    HTTP
+    http_req_duration..............: avg=82.78ms  min=505.9µs med=13.03ms max=483.52ms p(90)=318.55ms p(95)=346.9ms 
+      { expected_response:true }...: avg=82.78ms  min=505.9µs med=13.03ms max=483.52ms p(90)=318.55ms p(95)=346.9ms 
+    http_req_failed................: 0.00%  0 out of 1980
+    http_reqs......................: 1980   122.983764/s
+
+    EXECUTION
+    iteration_duration.............: avg=133.24ms min=50.77ms med=63.44ms max=534ms    p(90)=368.97ms p(95)=397.27ms
+    iterations.....................: 1980   122.983764/s
+    vus............................: 3      min=3         max=20
+    vus_max........................: 20     min=20        max=20
+
+    NETWORK
+    data_received..................: 15 MB  920 kB/s
+    data_sent......................: 206 kB 13 kB/s
+
+
+
+
+running (16.1s), 00/20 VUs, 1980 complete and 0 interrupted iterations
+default ✓ [ 100% ] 00/20 VUs  16s
